@@ -1,0 +1,44 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Laravel storage and cache
+/storage/app/public
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/storage/logs
+/bootstrap/cache/*.php
+
+# IDE and system files
+/.idea/
+/.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Vite / build outputs
+/public/build
+/public/hot
+/.vercel
+/.next
+
+# Composer lock if you don't want to commit (optional)
+# composer.lock
+
+# SQLite database (optional to exclude from VCS)
+/database/database.sqlite
+
+# Coverage
+coverage/
